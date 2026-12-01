@@ -243,6 +243,11 @@ display:flex;align-items:center;gap:40px;flex-wrap:wrap}
 letter-spacing:-.02em;line-height:1.05;text-transform:uppercase}
 .gapchip a{border-bottom-color:rgba(0,15,65,.35)}
 .coverage-only #gap .tape,.coverage-only #gap .gapstats,.no-gap-chip #gap .gapchip{display:none}
+.low-coverage #who,.low-coverage #gap,.low-coverage #sentiment,.low-coverage .scan-nav a[href="#who"],.low-coverage .scan-nav a[href="#sentiment"],.no-hero-image .hero .stage>picture{display:none}
+.low-coverage .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.low-coverage .tiles:empty{display:none}
+.low-coverage .tiles span{text-transform:none;letter-spacing:0;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+@media (max-width:860px){.low-coverage .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.low-coverage .tiles{grid-template-columns:minmax(0,1fr)}}
 .gapstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
 .gapstats div{background:rgba(255,255,255,.12);border-radius:25px;padding:26px}
 .gapstats b{display:block;font-size:clamp(24px,2.6vw,38px);font-weight:700;letter-spacing:-.04em;line-height:1}
@@ -564,7 +569,7 @@ body:not(:has(#roster .pick)) .hero-actions .evidence-jump{display:inline-block}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}.bfill{width:var(--w)}.seg{width:var(--w)}</style></noscript>
 </head>
-<body class="cta-1 coverage-only no-gap-chip">
+<body class="cta-1 coverage-only no-gap-chip low-coverage">
 
 <div class="mast"><div class="wrap"><div class="grid">
 <a class="logo" href="https://arch.agency/"><svg class="wordmark" viewBox="0 0 83 22" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ARCH."><path d="M12.9221 21.6938H16.6558L8.3093 0L0 21.6938H3.75839L4.64875 19.2654L11.9792 19.268L12.9221 21.6938ZM5.78611 16.2115C6.62793 13.7814 7.46899 11.3512 8.31107 8.92062L10.8443 16.218C9.15867 16.2163 7.47251 16.2137 5.78636 16.2112L5.78611 16.2115ZM30.5568 21.6938H34.6761L29.0098 12.544C29.0098 12.544 32.8828 11.7136 33.4664 8.05251C33.4664 8.05251 34.9666 1.00467 26.6508 0.585655H19.6557V4.1403L22.9621 9.37225V9.39451H19.6557V21.6938H23.1532V12.9158H25.1538L25.1555 12.9193H25.1598L30.5568 21.69Z" fill="#000F41"/><path d="M23.1533 12.9154V21.6934H23.1651V12.9187H25.1556L25.1539 12.9154H23.1533ZM53.1342 5.87189L55.6028 3.39297C55.6028 3.39297 52.9616 0.29249 48.2774 0.282122C48.2774 0.282122 42.6322 -0.0516709 39.4643 4.8604C39.4643 4.8604 35.5148 11.0942 39.4643 17.3802C39.4643 17.3802 42.2084 21.9913 48.1074 21.9913C48.1074 21.9913 52.2488 22.315 55.6028 18.926L53.1136 16.4099C53.1136 16.4099 51.3552 18.4597 48.3453 18.4693C48.3453 18.4693 41.6228 18.6736 41.2959 11.3441C41.2959 11.3441 40.8635 3.63598 48.7105 3.84991C48.7098 3.84991 51.1716 3.86964 53.1342 5.87189ZM71.9986 0.585317V9.34764H63.3301V0.585317H59.8293V21.6934H63.3301V12.8717H71.9986V21.6934H75.4861V0.585317H71.9986ZM81.12 21.8909C82.1583 21.8909 83.0001 21.0403 83.0001 19.9906C83.0001 18.9412 82.1583 18.0905 81.12 18.0905C80.0818 18.0905 79.2402 18.9412 79.2402 19.9906C79.2402 21.04 80.0818 21.8909 81.12 21.8909Z" fill="#000F41"/></svg></a>
@@ -577,63 +582,78 @@ body:not(:has(#roster .pick)) .hero-actions .evidence-jump{display:inline-block}
 <!-- ======================= HERO ======================= -->
 <section class="beat hero"><div class="wrap">
 <div class="stage rv">
-<picture><source srcset="assets/thumbs/unavailable.webp" type="image/webp"><img src="assets/thumbs/unavailable.jpg" alt="No observed target-game footage" width="800" height="450" fetchpriority="high" sizes="100vw" class=""></picture>
+<picture><source srcset="assets/thumbs/U1PR0FEkhrY.webp" type="image/webp"><img src="assets/thumbs/U1PR0FEkhrY.jpg" alt="Final Front Tower : Gameplay Walkthrough Part 1 (iOS,Android)" width="800" height="450" fetchpriority="high" sizes="100vw" class=""></picture>
 <div class="kicker">Final Front &middot; YouTube coverage &amp; creator audit</div>
-<h1 class="rv">No sampled coverage yet. Test a deck video.</h1>
-<p class="hero-src rv"><a href="#sentiment">0 sampled videos</a> across 0 channels, 1 Nov 2026 to 1 Dec 2026. This is a search sample, so it misses some videos.</p>
+<h1 class="rv">Little coverage. Test similar-game creators.</h1>
+<p class="hero-src rv"><a href="#volume">6 creator videos</a> of Final Front found in our YouTube search from 1 Dec 2025 to 1 Dec 2026; the biggest has 1,265 views. 4 creators who cover similar games come first, each with a proposed brief.</p>
 <nav class="hero-actions" aria-label="Scan next steps"><a class="cta-btn creator-jump" href="#roster">See the creator plan &darr;</a><a class="cta-btn evidence-jump" href="#volume">See the sample &darr;</a></nav>
 </div>
 </div></section>
 
 <!-- ======================= 05 ROSTER ======================= -->
 <section class="beat" id="roster"><div class="wrap"><div class="card">
-<div class="beat-head"><span class="snum">05</span><h2>A shortlist for<br>the next brief</h2></div>
-<p class="lede" style="margin-top:0">Each creator below is a separate proposed test. The question is whether viewers of mobile tower defense and deck videos click a tracked App Store link and install Final Front. Ask each for a dedicated long-form video and compare clicks and installs per link.</p>
+<div class="beat-head"><span class="snum">05</span><h2>Creators who cover<br>similar games</h2></div>
+<p class="lede" style="margin-top:0">Each channel below is one proposed test. Put a tracked App Store link in a first-look or deck-test video and measure whether viewers of a neighbouring deck or defense game click and install. Rates, willingness and audience transfer stay unknown until each creator is asked.</p>
 <div class="picks"><details class="pick rv"><summary>
-<span class="pno">01</span><picture><source srcset="assets/avatars/ipickmybutt.webp" type="image/webp"><img src="assets/avatars/ipickmybutt.jpg" alt="iPICKmyBUTT" width="64" height="64" loading="lazy" decoding="async"></picture>
-<span class="pid"><b><bdi data-verbatim>iPICKmyBUTT</bdi></b><i>Adjacent-game creator · median 7,417 views, latest 40 uploads</i><em class="pstat">NOT OBSERVED IN OUR TARGET SAMPLE</em></span>
+<span class="pno">01</span><picture><source srcset="assets/avatars/ian77-clashroyale.webp" type="image/webp"><img src="assets/avatars/ian77-clashroyale.jpg" alt="Ian77 - Clash Royale" width="64" height="64" loading="lazy" decoding="async"></picture>
+<span class="pid"><b><bdi data-verbatim>Ian77 - Clash Royale</bdi></b><i>Similar-game creator · median 86,420 views, latest 40 uploads</i><em class="pstat">COVERS SIMILAR GAMES</em></span>
 <span class="pbig pbig-low">0.1x<i>observed ratio</i></span>
-<span class="pline">NEW GAME!! style first look: play the opening, build a deck, give an honest install verdict.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
+<span class="pline">Ian77 - Clash Royale: a mid-roll segment, a new deck-building tower defense game I tried.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
+<div class="pbody"><div class="pstats"><div><b>603K</b><span>subscribers</span></div>
+<div><b>464,156,158</b><span>lifetime channel views</span></div>
+<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCraJG1NiZLjNDBQLhUZqWAg/about">open the channel</a></div></div>
+<div class="vrow"><a href="https://www.youtube.com/watch?v=0DHGOVOGUpM"><bdi data-verbatim>5 BEST Decks in Clash Royale for the NEW META!!</bdi></a><span class="vnum">132,804<i>3 Nov 2026</i></span></div><p class="chan-line">Ian77 - Clash Royale posts deck tests and top-ladder matches in Clash Royale, a real-time mobile card game. Final Front&#x27;s store text describes deck-building strategy with real-time tower defense, so the bridge is deck building plus live play on mobile. The genres are neighbours. This audience watches PvP, and how much of it moves to tower defense is uncertain. Brief: inside a long-form deck video, they build a deck and play Final Front on iOS, scripted only around that store line. Test whether viewers click the tracked App Store link and install. Willingness and iOS viewer share are unknown. Confirm audience location and agency rates first.</p></div></details><details class="pick rv"><summary>
+<span class="pno">02</span><picture><source srcset="assets/avatars/beakerslab.webp" type="image/webp"><img src="assets/avatars/beakerslab.jpg" alt="Beaker&#x27;s Lab" width="64" height="64" loading="lazy" decoding="async"></picture>
+<span class="pid"><b><bdi data-verbatim>Beaker&#x27;s Lab</bdi></b><i>Similar-game creator · median 21,421 views, latest 20 uploads</i><em class="pstat">COVERS SIMILAR GAMES</em></span>
+<span class="pbig pbig-low">0.02x<i>observed ratio</i></span>
+<span class="pline">Beaker&#x27;s Lab: a sponsored segment or short first look at Final Front, tied to the channel&#x27;s defense talk.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
+<div class="pbody"><div class="pstats"><div><b>1.39M</b><span>subscribers</span></div>
+<div><b>456,392,861</b><span>lifetime channel views</span></div>
+<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCEVG5ZsurV3r_lA-XFRSP2w/about">open the channel</a></div></div>
+<div class="vrow"><a href="https://www.youtube.com/watch?v=Oq3QN6zsGwE"><bdi data-verbatim>ok fine... I&#x27;LL DO IT</bdi></a><span class="vnum">21,542<i>29 Nov 2026</i></span></div><p class="chan-line">Beaker&#x27;s Lab&#x27;s recent uploads all cover Clash of Clans, with titles about new defenses and base progression. That audience follows defense building in a free-to-play mobile strategy game, a neighbouring genre to Final Front&#x27;s deck-building, real-time tower defense. Brief: a sponsored segment or short first look where they play Final Front on their own device, tied to the channel&#x27;s defense talk and scripted only around the store line. The integration is partly conceptual. Test whether viewers click the tracked App Store link and install. Check terms tied to the Supercell creator code first. Willingness and audience transfer are unknown.</p></div></details><details class="pick rv"><summary>
+<span class="pno">03</span><picture><source srcset="assets/avatars/ipickmybutt.webp" type="image/webp"><img src="assets/avatars/ipickmybutt.jpg" alt="iPICKmyBUTT" width="64" height="64" loading="lazy" decoding="async"></picture>
+<span class="pid"><b><bdi data-verbatim>iPICKmyBUTT</bdi></b><i>Similar-game creator · median 7,432 views, latest 40 uploads</i><em class="pstat">COVERS SIMILAR GAMES</em></span>
+<span class="pbig pbig-low">0.1x<i>observed ratio</i></span>
+<span class="pline">iPICKmyBUTT: a NEW GAME first look at Final Front, then a beginner guide follow-up.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
 <div class="pbody"><div class="pstats"><div><b>51.7K</b><span>subscribers</span></div>
 <div><b>28,598,201</b><span>lifetime channel views</span></div>
-<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCuUsZU_8IX6s83dQ1hx9Ntg/about">not observed in the target sample</a></div></div>
-<div class="vrow"><a href="https://www.youtube.com/watch?v=lnKrCGuKxUE"><bdi data-verbatim>RANDOM DICE 2: Beginner Guide</bdi></a><span class="vnum">13,460<i>12 Nov 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=xIqusfDUiU0"><bdi data-verbatim>NEW GAME!! Random Dice 2</bdi></a><span class="vnum">3,059<i>7 Nov 2026</i></span></div><p class="chan-line">iPICKmyBUTT covers new mobile releases, including a NEW GAME!! first look and a beginner guide for a Random Dice sequel, described in the upload as a real-time tower defense game. Brief (conceptual): a full-length first look playing the Final Front opening, building a deck and giving an install verdict, using only the store line on deck-building with real-time tower defense. Track the App Store link for clicks and installs. Tower defense trails Clash of Critters in uploads and standalone promo Shorts drew little, so transfer is unknown. Uploads are mostly mobile games, but viewer device share is not shown.</p></div></details><details class="pick rv"><summary>
-<span class="pno">02</span><picture><source srcset="assets/avatars/godlikemike.webp" type="image/webp"><img src="assets/avatars/godlikemike.jpg" alt="GodLikeMike" width="64" height="64" loading="lazy" decoding="async"></picture>
-<span class="pid"><b><bdi data-verbatim>GodLikeMike</bdi></b><i>Adjacent-game creator · median 4,192 views, latest 40 uploads</i><em class="pstat">NOT OBSERVED IN OUR TARGET SAMPLE</em></span>
+<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCuUsZU_8IX6s83dQ1hx9Ntg/about">open the channel</a></div></div>
+<div class="vrow"><a href="https://www.youtube.com/watch?v=lnKrCGuKxUE"><bdi data-verbatim>RANDOM DICE 2: Beginner Guide</bdi></a><span class="vnum">13,460<i>12 Nov 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=xIqusfDUiU0"><bdi data-verbatim>NEW GAME!! Random Dice 2</bdi></a><span class="vnum">3,059<i>7 Nov 2026</i></span></div><p class="chan-line">iPICKmyBUTT covers new mobile game releases, including recent first-look and beginner-guide videos for a mobile tower defense game. Viewers already come to this channel to find new mobile games, which is the closest format match in this roster. Brief: a first-look video where they play Final Front on iOS and walk through deck building and real-time defense as the store text describes, with a beginner guide as an optional second video. No modes or units get scripted. Test click-through and installs from the tracked App Store link. Coverage spreads across several titles, so audience transfer is uncertain, and rates and willingness are unknown.</p></div></details><details class="pick rv"><summary>
+<span class="pno">04</span><picture><source srcset="assets/avatars/godlikemike.webp" type="image/webp"><img src="assets/avatars/godlikemike.jpg" alt="GodLikeMike" width="64" height="64" loading="lazy" decoding="async"></picture>
+<span class="pid"><b><bdi data-verbatim>GodLikeMike</bdi></b><i>Similar-game creator · median 4,210 views, latest 40 uploads</i><em class="pstat">COVERS SIMILAR GAMES</em></span>
 <span class="pbig pbig-low">0.2x<i>observed ratio</i></span>
-<span class="pline">Deck-test first look: build a Final Front deck, play through it, close on an honest verdict.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
+<span class="pline">GodLikeMike: a first deck test video, deck shown up front, then honest first impressions.</span><span class="pmore" aria-hidden="true">Video &amp; details</span></summary>
 <div class="pbody"><div class="pstats"><div><b>20.9K</b><span>subscribers</span></div>
 <div><b>12,956,244</b><span>lifetime channel views</span></div>
-<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCtWJRCorG-6BWudpaREM6aw/about">not observed in the target sample</a></div></div>
-<div class="vrow"><a href="https://www.youtube.com/watch?v=PROPNhWuNBg"><bdi data-verbatim>WORLD RANK #1 New MODE?! 🏆 Which Deck Is The Best? | Rush Royale</bdi></a><span class="vnum">22,903<i>12 Oct 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=__SrpviHmxU"><bdi data-verbatim>200 Robot Stacks... But Can I Survive? | Rush Royale</bdi></a><span class="vnum">19,790<i>6 Nov 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=vwOI-wBndj4"><bdi data-verbatim>NEW WORLD BOSS MODE! 🤯 Tesla Hit the NEW Record🔥 | Rush Royale</bdi></a><span class="vnum">19,354<i>10 Oct 2026</i></span></div><p class="chan-line">GodLikeMike posts long Rush Royale deck tests almost daily. The store describes Final Front as combining deck-building strategy with real-time tower defense, the loop this audience already watches. Brief (conceptual): a dedicated deck-test video in the channel&#x27;s existing chapter style plus a Short cut from it, naming no modes, units or match formats. Track the App Store link for clicks and installs. Every recent upload is Rush Royale and the channel runs a Rush Royale creator code, so confirm no category conflict and audience location. Footage device is not stated, and transfer to another title is untested.</p></div></details></div>
-<p class="cap">The linked adjacent receipts are dated 10 Oct 2026 to 12 Nov 2026; the target-game sample covers 1 Nov 2026 to 1 Dec 2026. Creators are listed by the median views of their latest recorded uploads, the typical audience of one more video. Each ratio divides that median by public subscribers. Both are observed figures and no forecast; the linked videos are the largest recorded adjacent receipts. Adjacent-game evidence is excluded from every target-game total above. Creator rates, schedules, willingness and audience transfer require confirmation. Footage ownership was not independently verified.</p>
-<div class="folio"><span class="fn">05</span><span class="fk">The roster</span><span class="fr">Candidates to discuss</span></div>
+<div><a class="tag tag-acc" href="https://www.youtube.com/channel/UCtWJRCorG-6BWudpaREM6aw/about">open the channel</a></div></div>
+<div class="vrow"><a href="https://www.youtube.com/watch?v=PROPNhWuNBg"><bdi data-verbatim>WORLD RANK #1 New MODE?! 🏆 Which Deck Is The Best? | Rush Royale</bdi></a><span class="vnum">22,903<i>12 Oct 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=__SrpviHmxU"><bdi data-verbatim>200 Robot Stacks... But Can I Survive? | Rush Royale</bdi></a><span class="vnum">19,790<i>6 Nov 2026</i></span></div><div class="vrow"><a href="https://www.youtube.com/watch?v=vwOI-wBndj4"><bdi data-verbatim>NEW WORLD BOSS MODE! 🤯 Tesla Hit the NEW Record🔥 | Rush Royale</bdi></a><span class="vnum">19,354<i>10 Oct 2026</i></span></div><p class="chan-line">GodLikeMike uploads Rush Royale deck tests, ranked pushes and boss events. Rush Royale is a peer game built on the loop Final Front&#x27;s store text describes, building a deck and then defending in real time. This is the most direct genre bridge in the roster, with a smaller but repeatable audience, so treat it as a targeted test. Brief: the channel&#x27;s usual deck-test format, a deck shown before real-time defense runs, with no units or modes scripted. Test whether viewers click the tracked App Store link and install. Check conflicts with the Rush Royale creator code they promote and confirm audience location first.</p></div></details></div>
+<p class="cap">The linked adjacent receipts are dated 10 Oct 2026 to 29 Nov 2026; the coverage search covers 1 Dec 2025 to 1 Dec 2026. Creators are listed by the median views of their latest recorded uploads, the typical audience of one more video. Each ratio divides that median by public subscribers. Both are observed figures and no forecast; the linked videos are the largest recorded adjacent receipts. Adjacent-game evidence is excluded from every target-game total above. Creator rates, schedules, willingness and audience transfer require confirmation. Footage ownership was not independently verified. These are the creators we would approach, in that order. Each brief is gone through on a 30-minute call.</p>
+<div class="folio"><span class="fn">05</span><span class="fk">The roster</span><span class="fr">Candidates for a first brief</span></div>
 </div></div></section>
 
 <!-- ======================= 01 VOLUME ======================= -->
 <section class="beat" id="volume"><div class="wrap"><div class="card">
-<div class="folio"><span class="fn">01</span><span class="fk">Volume</span></div>
-<div class="beat-head"><span class="snum">01</span><h2>How much<br>coverage there is</h2></div>
+<div class="folio"><span class="fn">01</span><span class="fk">Coverage found</span></div>
+<div class="beat-head"><span class="snum">01</span><h2>What coverage<br>exists</h2></div>
 <div class="poster">
-<div class="num rv" data-count="0">0</div>
-<div class="unit rv" style="--d:80ms">target-game videos in the recorded sample</div>
-<p class="sub rv" style="--d:160ms">Search matches are reviewed for relevance before this count is calculated.</p>
+<div class="num rv" data-count="6">6</div>
+<div class="unit rv" style="--d:80ms">creator videos of the game</div>
+<p class="sub rv" style="--d:160ms">Searched from 1 Dec 2025 to 1 Dec 2026. Our last-30-days sample held none of them. 34 search results on the game's own, publisher or platform channels are left out.</p>
 </div>
 <div>
 <div class="tiles">
-<div class="rv"><a href="#sentiment"><b class="num" data-count="0">0</b></a><span>videos in the sample</span></div>
-<div class="rv"><a href="#sentiment"><b class="num" data-count="0">0</b></a><span>sampled channels</span></div>
-<div class="rv"><a href="#sentiment"><b class="num" data-count="0">0</b></a><span>sampled views</span></div>
-<div class="rv"><a href="#sentiment"><b class="num" data-count="0">0</b></a><span>sampled videos with a paid-promotion flag</span></div>
+<div class="rv"><a href="https://www.youtube.com/watch?v=U1PR0FEkhrY"><b class="num" data-count="1169">1,169</b></a><span>views &middot; <bdi data-verbatim>Final Front Tower : Gameplay Walkthrough Part 1 (iOS,Android)</bdi> &middot; <bdi data-verbatim>JustGameplay</bdi> &middot; 21 Jan 2026</span></div>
+<div class="rv"><a href="https://www.youtube.com/watch?v=W_xr-sMV2Q4"><b class="num" data-count="729">729</b></a><span>views &middot; <bdi data-verbatim>Final Front: Tower Defense TD, God Breaker, Nut Drop, Wood Loop, Color Cannon! | New Games Daily</bdi> &middot; <bdi data-verbatim>New Games Daily</bdi> &middot; 30 Dec 2025</span></div>
+<div class="rv"><a href="https://www.youtube.com/watch?v=92ZpsV4g-jw"><b class="num" data-count="194">194</b></a><span>views &middot; <bdi data-verbatim>Final Front: Tower Defense TD - All Levels Gameplay Pop Pi (Chapter 1)</bdi> &middot; <bdi data-verbatim>Pop Pi</bdi> &middot; 30 Oct 2026</span></div>
 </div>
-<p class="cap" style="margin-top:22px"><a href="#sentiment">0 sampled views</a> across 0 videos and 0 channels. Adjacent-game videos are separate.</p>
+<p class="cap" style="margin-top:22px">Results on channels already known to be the game's own, publisher or platform channels were set aside, and videos from the last-30-days sample kept their earlier review. Every new readable result left after those exclusions and the full check's holds was checked by two independent reads of its title, description and channel, and counts only when both place it on this game and every review places its channel as an independent creator. 3 videos from channels speaking to audiences outside the markets this report covers are counted but not listed.</p>
 <details class="sample-detail"><summary>Sample figures and scope</summary>
 <div class="stamp-num num" data-count="0">0</div>
 <div class="stamp-lab">videos in the recorded target-game sample</div>
 <div class="finds">
 <div class="find rv"><span class="n num" data-count="0">0</span><span class="l">sampled target-game videos</span></div>
 <div class="find rv"><span class="n num" data-count="0">0</span><span class="l">channels in the sample</span></div>
-<div class="find rv"><span class="n num" data-count="2">2</span><span class="l">adjacent candidates</span></div>
+<div class="find rv"><span class="n num" data-count="4">4</span><span class="l">creators we would approach first</span></div>
 </div>
 </details>
 </div>
@@ -653,8 +673,8 @@ body:not(:has(#roster .pick)) .hero-actions .evidence-jump{display:inline-block}
 </div>
 <label class="channel-selector" hidden>Explore a channel<select aria-controls="chans"></select></label>
 <div class="chans" id="chans" aria-live="polite"></div>
-<div class="callout rv"><b>The recorded sample held no independent creator videos about Final Front.</b>
-<span>After relevance filtering, the only on-topic uploads came from a channel tied to the game, kept out of coverage. The official comparison was not made here, and an empty sample does not prove no earlier coverage.</span></div>
+<div class="callout rv"><b>The sample shows where coverage is concentrated.</b>
+<span>Open the channel cards to inspect the source videos.</span></div>
 </div>
 </div></div></section>
 
@@ -744,6 +764,7 @@ body:not(:has(#roster .pick)) .hero-actions .evidence-jump{display:inline-block}
 <li>Paid-promotion status reflects the API flag declared by the uploader where available. The watch-page overlay was not independently checked. Missing flags are unknown; an undeclared placement may still be paid.</li>
 <li>Off-topic matches are excluded from target-game sample counts. Adjacent-game evidence remains separate.</li>
 <li>4 videos from 1 channel run by the game's developer, publisher or a platform holder were left out of every coverage count, share, chart and table on this page, which count third-party channels only.</li>
+<li>The last-30-days sample held 0 creator videos, so the first 3 search terms ran again over 1 Dec 2025 to 1 Dec 2026. Every new readable result left after the exclusions had two independent reads, and only creators' own videos of the game were kept.</li>
 <li>Search queries: final front tower defense, final front tower defense td, final front td, final front tower defense gameplay, final front tower defense guide, final front tower defense tips, final front tower defense deck, final front tower defense review, final front tower defense update, final front tower defense boss.</li>
 <li>Content labels were assigned from title and channel evidence. A second independent pass re-checked a sample of the records. Adjacent creators have separate search and recent-upload evidence; they do not enter target-game totals.</li>
 </ul>
